@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Tariq Aziz | Associate Professor Soil Science</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <style>
+        :root {
+            --primary: #1b5e20; /* UAF Green */
+            --secondary: #2e7d32;
+            --accent: #ffd700;
+            --dark: #1a1a1a;
+            --light: #f8f9fa;
+            --glass: rgba(255, 255, 255, 0.95);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; color: var(--dark); background: #fff; overflow-x: hidden; }
+
+        /* Navigation */
+        nav {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: var(--glass); backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1); padding: 10px 0;
+        }
+        .nav-container {
+            max-width: 1200px; margin: 0 auto; display: flex;
+            justify-content: space-between; align-items: center; padding: 0 20px;
+        }
+        .logos { display: flex; gap: 20px; align-items: center; }
+        .logos img { height: 50px; transition: transform 0.3s; }
+        .logos img:hover { transform: scale(1.1); }
+        
+        .nav-links { display: flex; gap: 25px; list-style: none; }
+        .nav-links a { 
+            text-decoration: none; color: var(--dark); font-weight: 600; 
+            font-size: 0.9rem; text-transform: uppercase; transition: 0.3s;
+        }
+        .nav-links a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh; margin-top: 70px; display: flex; align-items: center;
+            background: linear-gradient(rgba(27, 94, 32, 0.8), rgba(27, 94, 32, 0.8)), 
+                        url('1000071938.jpg') center/cover no-repeat;
+            color: white; text-align: center; padding: 0 20px;
+        }
+        .hero-content { max-width: 800px; margin: 0 auto; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; font-weight: 300; opacity: 0.9; }
+
+        /* Sections */
+        section { padding: 100px 20px; max-width: 1100px; margin: 0 auto; }
+        .section-title { 
+            font-family: 'Playfair Display', serif; font-size: 2.5rem; 
+            color: var(--primary); margin-bottom: 40px; border-left: 5px solid var(--primary);
+            padding-left: 20px;
+        }
+
+        /* Intro Grid */
+        .intro-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 50px; align-items: start; }
+        .profile-pic { width: 100%; border-radius: 15px; box-shadow: 20px 20px 0 var(--primary); }
+
+        /* Cards & Lists */
+        .card {
+            background: white; padding: 25px; border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); margin-bottom: 20px;
+            border-bottom: 3px solid transparent; transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); border-bottom: 3px solid var(--primary); }
+        
+        .article-link {
+            display: block; padding: 15px; background: #f0f4f0; margin: 10px 0;
+            border-radius: 8px; text-decoration: none; color: var(--primary);
+            font-weight: 600; transition: 0.3s;
+        }
+        .article-link:hover { background: var(--primary); color: white; }
+
+        /* Publication Scroller */
+        .pub-container {
+            max-height: 500px; overflow-y: auto; padding-right: 15px;
+            border: 1px solid #eee; border-radius: 10px; padding: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .intro-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; }
+        }
+
+        .btn-cv {
+            display: inline-block; padding: 15px 35px; background: var(--accent);
+            color: var(--dark); text-decoration: none; font-weight: 700;
+            border-radius: 50px; margin-top: 20px; transition: 0.3s;
+        }
+        .btn-cv:hover { background: #fff; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logos">
+                <img src="https://web.uaf.edu.pk/Assets/images/logo.png" alt="UAF Logo">
+                <img src="https://initrogen.org/sites/default/files/logo_0.png" alt="INI Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#students">Students</a></li>
+                <li><a href="#conferences">Conferences</a></li>
+                <li><a href="#articles">Articles</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content animate__animated animate__fadeInUp">
+            <h1>Dr. Tariq Aziz</h1>
+            <p>Regional Director (South Asia) - INI | Associate Professor of Soil Science</p>
+            <a href="https://www.canva.com/design/DAHEa3Bsuyk/uk4SPmG-jKGt9OZgf7l9YA/edit" target="_blank" class="btn-cv">
+                <i class="fas fa-file-pdf"></i> VIEW INTERACTIVE CV
+            </a>
+        </div>
+    </header>
+
+    <section id="intro">
+        <div class="intro-grid">
+            <img src="1000071938.jpg" alt="Dr. Tariq Aziz" class="profile-pic">
+            <div>
+                <h2 class="section-title">Introduction</h2>
+                <p>Dr. Aziz serves as the Regional Director for South Asia at the International Nitrogen Initiative (INI) and holds the position of Associate Professor of Soil Science at the University of Agriculture, Faisalabad (UAF), Pakistan. He is the lead partner from Pakistan in the global project "South Asia Nitrogen Hub" and is also involved in the UNEP/GEF funded project “International Nitrogen Management Systems (INMS)”.</p>
+                <br>
+                <p>As a lead Editor, he has published “Nitrogen Assessment: Pakistan as a case study”. Dr. Aziz has published more than 120 research articles and produced >40 M.Sc. and 5 Ph.D students. His research interests focus on improving fertilizer use efficiency, nutrient recycling, and nutrient pollution.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" style="background: #f9f9f9;">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="card">
+            <h3>Principal, Sub-Campus Depalpur</h3>
+            <p>University of Agriculture, Faisalabad | 2018 - 2023</p>
+        </div>
+        <div class="card">
+            <h3>Associate Professor</h3>
+            <p>University of Agriculture, Faisalabad | 2013 - Present</p>
+        </div>
+        <div class="card">
+            <h3>Adjunct Senior Lecturer</h3>
+            <p>University of Western Australia | 2014 - Present</p>
+        </div>
+    </section>
+
+    <section id="students">
+        <h2 class="section-title">Research Supervision</h2>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div class="card" style="text-align: center;">
+                <h1 style="font-size: 3rem; color: var(--primary);">48+</h1>
+                <p>M.Sc. (Hons.) Students Produced</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h1 style="font-size: 3rem; color: var(--primary);">5</h1>
+                <p>Ph.D. Students Produced</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="articles" style="background: #f4f4f4;">
+        <h2 class="section-title">Featured Articles</h2>
+        <div class="article-grid">
+            <a href="https://www.thefridaytimes.com/23-Mar-2026/gulf-crisis-already-reaching-south-asia-s-dinner-tables" target="_blank" class="article-link">Gulf Crisis Reaching South Asia's Dinner Tables <i class="fas fa-external-link-alt"></i></a>
+            <a href="https://www.thefridaytimes.com/26-Nov-2025/pakistan-unea-7-turning-climate-ambition-action-global-leadership" target="_blank" class="article-link">Pakistan at UNEA-7: Global Leadership <i class="fas fa-external-link-alt"></i></a>
+            <a href="https://www.thefridaytimes.com/01-Jul-2025/pakistan-leads-global-call-to-tackle-hidden-nitrogen-pollution-crisis-at-unea-7" target="_blank" class="article-link">Hidden Nitrogen Pollution Crisis <i class="fas fa-external-link-alt"></i></a>
+            <a href="https://www.thefridaytimes.com/01-May-2025/smarter-fertiliser-use-a-key-to-food-security-climate-action-and-clean-environments" target="_blank" class="article-link">Smarter Fertiliser Use & Food Security <i class="fas fa-external-link-alt"></i></a>
+        </div>
+    </section>
+
+    <section id="books">
+        <h2 class="section-title">Publications & Books</h2>
+        <div class="pub-container">
+            <div class="card">
+                <strong>Nitrogen Assessment: Pakistan as a case study (2021)</strong>
+                <p>Elsevier Academic Press Publishers, USA. ISBN: 9780128244173</p>
+            </div>
+            <div class="card">
+                <strong>Pakistan Nitrogen Policy Report (2024)</strong>
+                <p>Abbas, A., Aziz, T., et al. South Asia Nitrogen Hub (SANH).</p>
+            </div>
+            <p><em>... Scroll for more peer-reviewed articles (120+) ...</em></p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact & Professional Links</h2>
+        <div class="intro-grid">
+            <div class="card">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-envelope"></i> draziz@uaf.edu.pk</p>
+                <p><i class="fas fa-university"></i> Institute of Soil & Environmental Sciences, UAF</p>
+            </div>
+            <div class="card">
+                <h3>Quick Links</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                    <a href="https://orcid.org/0000-0002-4300-3813" target="_blank" class="article-link">ORCID</a>
+                    <a href="https://www.linkedin.com/in/tariq-aziz-44b95024/" target="_blank" class="article-link">LinkedIn</a>
+                    <a href="https://initrogen.org/content/tariq-aziz" target="_blank" class="article-link">INI Profile</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--dark); color: white; text-align: center; padding: 40px;">
+        <p>&copy; 2026 Dr. Tariq Aziz. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        ScrollReveal().reveal('.card', { delay: 200, distance: '50px', origin: 'bottom', interval: 100 });
+        ScrollReveal().reveal('.section-title', { delay: 100, origin: 'left', distance: '30px' });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
